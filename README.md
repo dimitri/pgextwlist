@@ -227,17 +227,15 @@ control each time a utility statement is issued. When this statement is a
 and checked against the whitelist. *Superuser* is obtained as in the usual
 `SECURITY DEFINER` case, except hard coded to target the *bootstrap user*.
 
-## Maintenance & Support
+## Funding
 
-This project is maintained through [OSS
-Maintenance](https://oss.theartofpostgresql.com) — a funded model designed
-for **cloud providers and enterprises** running pgextwlist in production.
+pgextwlist is open source, developed in public, and free to use. Its maintenance is
+funded by the companies that run it in production, through [OSS
+Maintenance](https://oss.theartofpostgresql.com/pgextwlist/). Funding is what makes a quarterly release goal
+possible, and it gives funded members an earlier look at their issues (a
+written first assessment within 5 business days, a target) and a say in the
+roadmap.
 
-- Priority bug fixes and improvements via a paid queue
-- Quarterly releases with predictable delivery
-- Upstream-first: fixes land in the project itself
-
-PostgreSQL consultancies can also subscribe at the **Partner** tier to cover
-their entire client base under a single plan.
-
-**[View support plans](https://oss.theartofpostgresql.com/#pricing)**
+Companies that ship, host or support PostgreSQL for others can join the
+[Partner Program](https://oss.theartofpostgresql.com/partner/). A public [quarterly
+report](https://oss.theartofpostgresql.com/letters/) shows what moved.
