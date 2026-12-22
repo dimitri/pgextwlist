@@ -7,8 +7,8 @@ set client_min_messages = debug;
 set extwlist.custom_path = '';
 set role mere_mortal;
 
--- in the hope refint stays at version 1.0 in PostgreSQL
-create extension refint;
-alter extension refint update;
-comment on extension refint is 'snarky remark';
-drop extension refint, refint;
+-- in the hope insert_username stays at version 1.0 in PostgreSQL
+create extension insert_username;
+alter extension insert_username update;
+comment on extension insert_username is 'snarky remark';
+drop extension insert_username, insert_username;

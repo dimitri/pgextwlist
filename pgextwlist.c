@@ -528,17 +528,17 @@ call_ProcessUtility(PROCESS_UTILITY_PROTO_ARGS,
 		{
 			Node	   *parsetree = pstmt->utilityStmt;
 			ListCell   *lc;
-			char	   *name = NULL;
+			char	   *extname = NULL;
 
 			foreach(lc, ((DropStmt *) parsetree)->objects)
 			{
 				List	   *objname = lfirst(lc);
 #if PG_MAJOR_VERSION < 1500
-				name = strVal((Value *) objname);
+				extname = strVal((Value *) objname);
 #else
-				name = strVal(castNode(String, objname));
+				extname = strVal(castNode(String, objname));
 #endif
-				call_extension_scripts(name, schema, action,
+				call_extension_scripts(extname, schema, action,
 									   "before", old_version, new_version);
 			}
 		}
@@ -555,17 +555,17 @@ call_ProcessUtility(PROCESS_UTILITY_PROTO_ARGS,
 		{
 			Node	   *parsetree = pstmt->utilityStmt;
 			ListCell   *lc;
-			char	   *name = NULL;
+			char	   *extname = NULL;
 
 			foreach(lc, ((DropStmt *) parsetree)->objects)
 			{
 				List	   *objname = lfirst(lc);
 #if PG_MAJOR_VERSION < 1500
-				name = strVal((Value *) objname);
+				extname = strVal((Value *) objname);
 #else
-				name = strVal(castNode(String, objname));
+				extname = strVal(castNode(String, objname));
 #endif
-				call_extension_scripts(name, schema, action,
+				call_extension_scripts(extname, schema, action,
 									   "after", old_version, new_version);
 			}
 		}
