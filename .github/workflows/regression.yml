@@ -4,6 +4,8 @@ on: [push, pull_request]
 jobs:
   test:
     strategy:
+      # one failing version must not hide the results of the others
+      fail-fast: false
       matrix:
         pg:
           - 20

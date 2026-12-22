@@ -10,11 +10,10 @@ from pg_settings where name = 'server_version_num';
 set client_min_messages = debug;
 set extwlist.custom_path = '';
 set role mere_mortal;
--- in the hope refint stays at version 1.0 in PostgreSQL
-create extension refint;
-alter extension refint update;
-NOTICE:  version "1.0" of extension "refint" is already installed
-comment on extension refint is 'snarky remark';
-drop extension refint, refint;
-DEBUG:  drop auto-cascades to function check_primary_key()
-DEBUG:  drop auto-cascades to function check_foreign_key()
+-- in the hope insert_username stays at version 1.0 in PostgreSQL
+create extension insert_username;
+alter extension insert_username update;
+NOTICE:  version "1.0" of extension "insert_username" is already installed
+comment on extension insert_username is 'snarky remark';
+drop extension insert_username, insert_username;
+DEBUG:  drop auto-cascades to function insert_username()

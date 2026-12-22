@@ -54,8 +54,8 @@ FROM pg_settings WHERE name = 'extwlist.custom_path';
 -- on a whitelisted extension whose subdir does not exist under the
 -- custom_path must succeed without error.
 SET ROLE mere_mortal;
-CREATE EXTENSION refint;
-DROP EXTENSION refint;
+CREATE EXTENSION insert_username;
+DROP EXTENSION insert_username;
 RESET ROLE;
 -- 5. Restore default so downstream tests start from a known state.
 RESET extwlist.custom_path;
